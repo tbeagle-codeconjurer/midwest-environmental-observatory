@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-13T03:20:50.630339+00:00",
+  "checked_at": "2026-12-13T18:31:54.197362+00:00",
   "status": "error",
-  "error": "HTTP Error 404: Not Found",
+  "error": "HTTP Error 504: Gateway Timeout",
   "archive_retained": true
 }
