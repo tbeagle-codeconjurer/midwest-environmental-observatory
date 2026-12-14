@@ -11735,52 +11735,189 @@
       "kind": "Measured",
       "quality": "NOAA flag: V",
       "source": "https://api.weather.gov/stations/KSBN/observations/latest"
+    },
+    {
+      "time": "2026-12-13T22:10:00+00:00",
+      "station": "KBRL",
+      "metric": "temp",
+      "value": 39.2,
+      "kind": "Measured",
+      "quality": "NOAA flag: V",
+      "source": "https://api.weather.gov/stations/KBRL/observations/latest"
+    },
+    {
+      "time": "2026-12-13T22:10:00+00:00",
+      "station": "KBRL",
+      "metric": "wind",
+      "value": 6.912,
+      "kind": "Measured",
+      "quality": "NOAA flag: V",
+      "source": "https://api.weather.gov/stations/KBRL/observations/latest"
+    },
+    {
+      "time": "2026-12-13T22:10:00+00:00",
+      "station": "KBRL",
+      "metric": "direction",
+      "value": 210,
+      "kind": "Measured",
+      "quality": "NOAA flag: V",
+      "source": "https://api.weather.gov/stations/KBRL/observations/latest"
+    },
+    {
+      "time": "2026-12-14T07:35:00+00:00",
+      "station": "KEOK",
+      "metric": "temp",
+      "value": 35.6,
+      "kind": "Measured",
+      "quality": "NOAA flag: V",
+      "source": "https://api.weather.gov/stations/KEOK/observations/latest"
+    },
+    {
+      "time": "2026-12-14T07:35:00+00:00",
+      "station": "KEOK",
+      "metric": "wind",
+      "value": 6.935,
+      "kind": "Measured",
+      "quality": "NOAA flag: V",
+      "source": "https://api.weather.gov/stations/KEOK/observations/latest"
+    },
+    {
+      "time": "2026-12-14T07:35:00+00:00",
+      "station": "KEOK",
+      "metric": "direction",
+      "value": 50,
+      "kind": "Measured",
+      "quality": "NOAA flag: V",
+      "source": "https://api.weather.gov/stations/KEOK/observations/latest"
+    },
+    {
+      "time": "2026-12-14T07:45:00+00:00",
+      "station": "KIRK",
+      "metric": "temp",
+      "value": 33.8,
+      "kind": "Measured",
+      "quality": "NOAA flag: V",
+      "source": "https://api.weather.gov/stations/KIRK/observations/latest"
+    },
+    {
+      "time": "2026-12-14T07:45:00+00:00",
+      "station": "KIRK",
+      "metric": "wind",
+      "value": 6.912,
+      "kind": "Measured",
+      "quality": "NOAA flag: V",
+      "source": "https://api.weather.gov/stations/KIRK/observations/latest"
+    },
+    {
+      "time": "2026-12-14T07:45:00+00:00",
+      "station": "KIRK",
+      "metric": "direction",
+      "value": 30,
+      "kind": "Measured",
+      "quality": "NOAA flag: V",
+      "source": "https://api.weather.gov/stations/KIRK/observations/latest"
+    },
+    {
+      "time": "2026-12-14T07:54:00+00:00",
+      "station": "KUIN",
+      "metric": "temp",
+      "value": 35.06,
+      "kind": "Measured",
+      "quality": "NOAA flag: S",
+      "source": "https://api.weather.gov/stations/KUIN/observations/latest"
+    },
+    {
+      "time": "2026-12-14T07:54:00+00:00",
+      "station": "KUIN",
+      "metric": "wind",
+      "value": 4.698,
+      "kind": "Measured",
+      "quality": "NOAA flag: S",
+      "source": "https://api.weather.gov/stations/KUIN/observations/latest"
+    },
+    {
+      "time": "2026-12-14T07:54:00+00:00",
+      "station": "KUIN",
+      "metric": "direction",
+      "value": 350,
+      "kind": "Measured",
+      "quality": "NOAA flag: S",
+      "source": "https://api.weather.gov/stations/KUIN/observations/latest"
+    },
+    {
+      "time": "2026-12-14T07:55:00+00:00",
+      "station": "KGBG",
+      "metric": "temp",
+      "value": 32.0,
+      "kind": "Measured",
+      "quality": "NOAA flag: S",
+      "source": "https://api.weather.gov/stations/KGBG/observations/latest"
+    },
+    {
+      "time": "2026-12-14T07:55:00+00:00",
+      "station": "KGBG",
+      "metric": "wind",
+      "value": 6.935,
+      "kind": "Measured",
+      "quality": "NOAA flag: S",
+      "source": "https://api.weather.gov/stations/KGBG/observations/latest"
+    },
+    {
+      "time": "2026-12-14T07:55:00+00:00",
+      "station": "KGBG",
+      "metric": "direction",
+      "value": 10,
+      "kind": "Measured",
+      "quality": "NOAA flag: S",
+      "source": "https://api.weather.gov/stations/KGBG/observations/latest"
     }
   ],
-  "checked_at": "2026-12-13T18:31:54.120679+00:00",
+  "checked_at": "2026-12-14T08:19:20.696630+00:00",
   "statuses": [
     {
       "station": "KBRL",
-      "status": "HTTP Error 503: Service Unavailable"
+      "status": "3 values returned",
+      "observation_time": "2026-12-13T22:10:00+00:00"
     },
     {
       "station": "KEOK",
       "status": "3 values returned",
-      "observation_time": "2026-12-13T17:35:00+00:00"
+      "observation_time": "2026-12-14T07:35:00+00:00"
     },
     {
       "station": "KIRK",
       "status": "3 values returned",
-      "observation_time": "2026-12-13T17:55:00+00:00"
+      "observation_time": "2026-12-14T07:45:00+00:00"
     },
     {
       "station": "KUIN",
       "status": "3 values returned",
-      "observation_time": "2026-12-13T17:55:00+00:00"
+      "observation_time": "2026-12-14T07:54:00+00:00"
     },
     {
       "station": "KGBG",
       "status": "3 values returned",
-      "observation_time": "2026-12-13T17:35:00+00:00"
+      "observation_time": "2026-12-14T07:55:00+00:00"
     },
     {
       "station": "KPIA",
-      "status": "3 values returned",
-      "observation_time": "2026-12-13T17:55:00+00:00"
+      "status": "0 values returned",
+      "observation_time": "2026-12-14T07:54:00+00:00"
     },
     {
       "station": "KDVN",
-      "status": "HTTP Error 503: Service Unavailable"
+      "status": "0 values returned",
+      "observation_time": "2026-12-14T07:52:00+00:00"
     },
     {
       "station": "KVPZ",
-      "status": "3 values returned",
-      "observation_time": "2026-12-13T17:55:00+00:00"
+      "status": "0 values returned",
+      "observation_time": "2026-12-14T07:56:00+00:00"
     },
     {
       "station": "KSBN",
-      "status": "3 values returned",
-      "observation_time": "2026-12-13T17:55:00+00:00"
+      "status": "0 values returned",
+      "observation_time": "2026-12-14T07:54:00+00:00"
     }
   ]
 }
