@@ -27,7 +27,11 @@ def main():
                 data=target.read_bytes();r.update(status='downloaded',sha256=hashlib.sha256(data).hexdigest())
             except Exception as e:r.update(status='unavailable',error=str(e))
         records.append(r)
-        print(r['valid_utc'],r['status'],flush=True)
+        print(
+    r['valid_utc'],
+    r['status'],
+    r.get('error', ''),
+    flush=True)
     manifest={'model':'NOAA GFS','run_utc':run.isoformat(),'window_start_utc':START.isoformat(),'window_end_utc':END.isoformat(),'grid_degrees':0.25,'variables':['10m eastward wind (m/s)','10m northward wind (m/s)'],'records':records,'warning':'Weather forecast only; not observed contamination or an exposure estimate.'}
     (out/'manifest.json').write_text(json.dumps(manifest,indent=2))
     if not a.plan and any(r['status']!='downloaded' for r in records): raise SystemExit('Incomplete download; rerun to retry missing files.')
